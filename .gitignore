@@ -1,0 +1,10 @@
+.env
+.venv/
+chroma_db/
+__pycache__/
+명세서_텍스트_대외비.txt
+AI코어프로젝트_2회차_요구사항정의서.pdf
+data/collect_cache.json
+CLAUDE.md
+*.zip
+~$*

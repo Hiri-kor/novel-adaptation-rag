@@ -1,0 +1,194 @@
+{
+  "answer_model": "gpt-6-luna",
+  "chat_timeout": 15,
+  "summary": {
+    "n": 20,
+    "median": 5.699999999999999,
+    "mean": 6.2,
+    "max": 10.7,
+    "within_7s": 12,
+    "retries": 0
+  },
+  "rows": [
+    {
+      "title": "일본 침몰",
+      "round": 1,
+      "collect": 0.9,
+      "retrieve": 1.8,
+      "answer": 3.2,
+      "total": 5.8,
+      "retries": 0
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "round": 1,
+      "collect": 0.0,
+      "retrieve": 3.1,
+      "answer": 6.5,
+      "total": 9.7,
+      "retries": 0
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "round": 1,
+      "collect": 0.0,
+      "retrieve": 1.9,
+      "answer": 1.8,
+      "total": 3.7,
+      "retries": 0
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "round": 1,
+      "collect": 0.0,
+      "retrieve": 2.4,
+      "answer": 3.2,
+      "total": 5.6,
+      "retries": 0
+    },
+    {
+      "title": "일본 침몰",
+      "round": 2,
+      "collect": 0.0,
+      "retrieve": 0.4,
+      "answer": 2.9,
+      "total": 3.4,
+      "retries": 0
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "round": 2,
+      "collect": 0.0,
+      "retrieve": 2.1,
+      "answer": 3.2,
+      "total": 5.3,
+      "retries": 0
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "round": 2,
+      "collect": 0.0,
+      "retrieve": 1.9,
+      "answer": 2.0,
+      "total": 4.0,
+      "retries": 0
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "round": 2,
+      "collect": 0.0,
+      "retrieve": 3.3,
+      "answer": 4.3,
+      "total": 7.7,
+      "retries": 0
+    },
+    {
+      "title": "일본 침몰",
+      "round": 3,
+      "collect": 0.0,
+      "retrieve": 0.3,
+      "answer": 2.1,
+      "total": 2.4,
+      "retries": 0
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "round": 3,
+      "collect": 0.1,
+      "retrieve": 5.8,
+      "answer": 4.9,
+      "total": 10.7,
+      "retries": 0
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "round": 3,
+      "collect": 0.0,
+      "retrieve": 2.0,
+      "answer": 2.2,
+      "total": 4.2,
+      "retries": 0
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "round": 3,
+      "collect": 0.0,
+      "retrieve": 1.7,
+      "answer": 3.7,
+      "total": 5.5,
+      "retries": 0
+    },
+    {
+      "title": "일본 침몰",
+      "round": 4,
+      "collect": 0.0,
+      "retrieve": 0.4,
+      "answer": 1.9,
+      "total": 2.4,
+      "retries": 0
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "round": 4,
+      "collect": 0.0,
+      "retrieve": 1.9,
+      "answer": 5.4,
+      "total": 7.4,
+      "retries": 0
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "round": 4,
+      "collect": 0.1,
+      "retrieve": 1.8,
+      "answer": 8.6,
+      "total": 10.4,
+      "retries": 0
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "round": 4,
+      "collect": 0.0,
+      "retrieve": 6.6,
+      "answer": 3.6,
+      "total": 10.2,
+      "retries": 0
+    },
+    {
+      "title": "일본 침몰",
+      "round": 5,
+      "collect": 0.0,
+      "retrieve": 0.5,
+      "answer": 1.8,
+      "total": 2.4,
+      "retries": 0
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "round": 5,
+      "collect": 0.0,
+      "retrieve": 6.3,
+      "answer": 3.1,
+      "total": 9.4,
+      "retries": 0
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "round": 5,
+      "collect": 0.1,
+      "retrieve": 1.7,
+      "answer": 7.0,
+      "total": 8.8,
+      "retries": 0
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "round": 5,
+      "collect": 0.1,
+      "retrieve": 2.5,
+      "answer": 3.5,
+      "total": 6.0,
+      "retries": 0
+    }
+  ]
+}

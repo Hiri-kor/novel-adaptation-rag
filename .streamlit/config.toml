@@ -1,0 +1,10 @@
+# 예외가 나도 화면에 오류 추적 정보를 보여 주지 않는다. (NF2004)
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"   # 우상단 Deploy 버튼 숨김
+
+[theme]
+primaryColor = "#22315A"
+backgroundColor = "#F3F5F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E2433"

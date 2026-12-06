@@ -1,0 +1,11 @@
+start
+step 14 하이브리드 검색 k=5
+saved 4-5_hybrid.png
+step 15 유사도 검색 k=10
+saved 4-3_topk10.png
+step 16 설정 원래대로 복구 (hybrid · k=5)
+step 17 근거 번호와 근거 목록
+saved 4-3_cite_match.png
+step 18 문서에 없는 질문
+saved 4-3_not_found.png
+done

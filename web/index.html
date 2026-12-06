@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원작과 각색</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- 답변·비교표의 마크다운 표시. 불러오지 못하면 app.js가 일반 텍스트로 보여 준다. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <button type="button" class="brand" id="home-btn">원작과 각색</button>
+
+    <div class="search" role="search">
+      <label for="novel-search" class="visually-hidden">소설 제목으로 찾기</label>
+      <input id="novel-search" type="search" placeholder="소설 제목으로 찾기" autocomplete="off"
+             role="combobox" aria-expanded="false" aria-controls="novel-options" aria-autocomplete="list">
+      <ul id="novel-options" class="options" role="listbox" hidden></ul>
+    </div>
+
+    <button type="button" class="topbar-link" id="finder-btn">조건으로 찾기</button>
+  </header>
+
+  <main id="main">
+    <div id="banner" class="banner" role="alert" hidden></div>
+
+    <!-- 첫 화면 -->
+    <section id="home" class="home">
+      <h1>소설이 영화가 되면서<br>무엇이 달라졌을까요</h1>
+      <p class="lead">영화로 만들어진 소설 <span id="novel-count">675</span>편에 대해 묻고 답합니다. 모든 답에는 근거가 된 문서가 함께 나옵니다.</p>
+      <div class="shelf" id="shelf" aria-label="추천 소설"></div>
+      <p class="home-hint">위 검색창에 제목을 입력하거나, 출간 연도·나라·장르로 <button type="button" class="text-link" data-go="finder">조건에 맞는 소설을 찾아보세요</button>.</p>
+    </section>
+
+    <!-- 소설 화면 -->
+    <section id="novel" class="novel" hidden>
+      <article class="spread" id="spread">
+        <div class="page">
+          <h1 id="novel-title"></h1>
+          <dl class="facts" id="novel-facts"></dl>
+          <ul class="genres" id="novel-genres"></ul>
+          <a id="novel-wiki" class="page-link" target="_blank" rel="noopener">위키백과에서 읽기</a>
+        </div>
+        <div class="screen">
+          <p class="screen-label" id="screen-label"></p>
+          <ol class="reel" id="novel-films"></ol>
+        </div>
+      </article>
+
+      <nav class="tabs" role="tablist" aria-label="소설 보기">
+        <button role="tab" id="tab-ask" aria-controls="panel-ask" aria-selected="true">질문하기</button>
+        <button role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false">원작과 영화 비교</button>
+        <button role="tab" id="tab-sources" aria-controls="panel-sources" aria-selected="false">근거 자료 <span id="doc-count" class="count"></span></button>
+      </nav>
+
+      <!-- 질문하기 -->
+      <section id="panel-ask" role="tabpanel" aria-labelledby="tab-ask" class="panel">
+        <div id="thread" class="thread" aria-live="polite"></div>
+        <div id="suggest" class="suggest"></div>
+        <form id="ask-form" class="composer">
+          <label for="question" class="visually-hidden">질문</label>
+          <textarea id="question" rows="1" maxlength="500" placeholder="이 소설이나 영화에 대해 물어보세요"></textarea>
+          <button type="submit" class="btn-ink">보내기</button>
+        </form>
+        <button type="button" id="clear-btn" class="text-link clear" hidden>이 소설의 대화 지우기</button>
+      </section>
+
+      <!-- 원작과 영화 비교 -->
+      <section id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" class="panel" hidden>
+        <div id="compare-pick" class="compare-pick"></div>
+        <div id="compares"></div>
+      </section>
+
+      <!-- 근거 자료 -->
+      <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" class="panel" hidden>
+        <p class="panel-intro">답변은 아래 문서에서만 근거를 찾습니다. 위키백과 문서는 질문할 때 필요한 만큼 자동으로 더해집니다.</p>
+        <ul id="doc-list" class="doc-list"></ul>
+        <div class="add-sources">
+          <button type="button" id="papers-btn" class="btn-line">관련 논문 PDF 찾아 넣기</button>
+          <label class="btn-line file-btn">
+            내 PDF 올리기
+            <input id="pdf-input" type="file" accept="application/pdf,.pdf">
+          </label>
+        </div>
+        <p id="source-note" class="note" aria-live="polite"></p>
+      </section>
+    </section>
+
+    <!-- 조건으로 찾기 -->
+    <section id="finder" class="finder" hidden>
+      <h1>조건으로 소설 찾기</h1>
+      <p class="lead">출간 연도, 원작 나라, 영화가 나온 시기, 장르를 섞어 적어 보세요.</p>
+      <form id="find-form" class="composer">
+        <label for="condition" class="visually-hidden">찾을 조건</label>
+        <input id="condition" maxlength="200" placeholder="예: 1990년대에 출간된 미국 과학 소설">
+        <button type="submit" class="btn-ink">찾기</button>
+      </form>
+      <div class="suggest" id="find-suggest"></div>
+      <div id="find-result"></div>
+    </section>
+  </main>
+</body>
+</html>

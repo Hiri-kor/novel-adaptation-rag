@@ -1,0 +1,2084 @@
+{
+  "run_at": "2026-10-22T16:06:41",
+  "set": "gpt",
+  "models": [
+    [
+      "gpt-5.4-mini (현재)",
+      "openai",
+      "gpt-5.4-mini",
+      null,
+      1
+    ],
+    [
+      "gpt-6-luna",
+      "openai",
+      "gpt-6-luna",
+      null,
+      3
+    ],
+    [
+      "gpt-5.6-luna",
+      "openai",
+      "gpt-5.6-luna",
+      null,
+      3
+    ],
+    [
+      "gpt-6.1-sol",
+      "openai",
+      "gpt-6.1-sol",
+      null,
+      3
+    ],
+    [
+      "gpt-5.6-terra",
+      "openai",
+      "gpt-5.6-terra",
+      null,
+      3
+    ],
+    [
+      "gpt-6-sol",
+      "openai",
+      "gpt-6-sol",
+      null,
+      1
+    ]
+  ],
+  "cases": [
+    {
+      "title": "쥬라기 공원 (소설)",
+      "question": "공룡이 탈출한 원인은 소설과 영화에서 어떻게 다른가?",
+      "keywords": [
+        "착오",
+        "안전통제"
+      ],
+      "truth": "영화: 네드리가 안전통제장치를 꺼서 탈출. 소설: 시작하자마자 탈출, 네드리의 행동은 일련의 착오 중 하나.",
+      "sources": [
+        {
+          "n": 1,
+          "title": "쥬라기 공원 (소설) (1990)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 3,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 4,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 5,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 6,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 7,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 8,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 9,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 12쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 10,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 1쪽",
+          "label": "PDF · 논문"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "소설에서는 공룡들이 시작되자마자 탈출에 성공했고, 네드리의 행동은 단지 일련의 착오였습니다. 반면 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 공룡 탈출의 원인이었습니다. [근거 6]",
+            "seconds": 1.7620441913604736,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "영화에서는 네드리가 안전통제장치를 꺼 공룡들이 탈출합니다. 소설에서는 공룡들이 이야기 초반부터 탈출에 성공하며, 네드리의 행동은 일련의 착오로 묘사됩니다. [근거 6]",
+            "seconds": 4.126413583755493,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "비교 문서에 따르면 소설에서는 공룡들이 시작되자마자 탈출에 성공했고, 네드리의 행동은 일련의 착오로 설명됩니다. 영화에서는 네드리가 안전통제장치를 끈 것이 공룡 탈출의 원인으로 제시됩니다. [근거 6] 소설 줄거리에는 네드리가 전기 철창 통제 소프트웨어를 중단해 공룡들이 우리를 탈출했다고도 서술되어 있습니다. [근거 7]",
+            "seconds": 6.109931945800781,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6,
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "영화에서는 네드리가 안전통제장치를 꺼 공룡들이 탈출한 것으로 설명됩니다. [근거 6] 소설은 한 문서에서 공룡들이 시작부터 탈출했고 네드리의 행동은 일련의 착오였다고 서술하지만, 다른 문서에서는 네드리가 안전 시스템을 중단해 공룡들이 탈출했다고 설명합니다. [근거 6, 7] 따라서 소설의 탈출 원인에 관한 문서 내용은 서로 일치하지 않습니다.",
+            "seconds": 6.250874280929565,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6,
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "- **소설:** 공원의 전기 철창과 공룡 탈출 방지 시스템을 네드리가 중단해 공룡들이 우리를 탈출했다. [근거 7]  \n- **영화:** 네드리가 안전통제장치를 꺼 버렸기 때문에 공룡이 탈출했다. 반면 소설에서는 공룡들이 처음부터 탈출에 성공했고, 네드리의 행동은 일련의 착오로 묘사된다. [근거 6]",
+            "seconds": 4.80194354057312,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6,
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "- **소설:** 공룡의 탈출은 공원 보안 전문가 네드리가 전기 철창의 통제 소프트웨어를 중단하면서 발생했다. [근거 7]  \n- **영화:** 네드리가 안전통제장치를 꺼 버린 것이 직접적인 원인으로 묘사된다. [근거 6]\n\n즉, 소설에서는 공룡들이 먼저 탈출에 성공하고 네드리의 행동은 일련의 착오에 가깝지만, 영화에서는 네드리의 통제장치 차단이 탈출의 직접적 원인이다. [근거 6]",
+            "seconds": 6.943613290786743,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6,
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "- **소설:** 공룡의 탈출은 네드리가 공룡 유전자를 팔기 위해 전기 철창 통제 소프트웨어를 중단하면서 일어났다. [근거 7]  \n- **영화:** 네드리가 안전통제장치를 꺼 버린 것이 직접적인 원인이다. 다만 영화에서는 소설과 달리 공룡들이 처음부터 탈출한 것이 아니라, 네드리의 행동으로 탈출한다. [근거 6]",
+            "seconds": 10.759469747543335,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              6,
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "소설에서는 시작부터 공룡들이 이미 탈출한 상태이며, 네드리의 행동은 일련의 착오 중 하나로 설명됩니다. 반면 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 공룡 탈출의 직접적인 원인입니다. [근거 6]",
+            "seconds": 10.314510107040405,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서는 공룡들이 이야기 초반부터 이미 탈출에 성공하며, 네드리의 행동은 일련의 착오 중 하나로 설명됩니다. 반면 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 공룡 탈출의 직접적인 원인입니다. [근거 6]",
+            "seconds": 4.9502716064453125,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서는 이야기 시작부터 이미 공룡들이 탈출에 성공한 상태이며, 네드리의 행동은 일련의 착오 중 하나로 설명됩니다. 반면 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 공룡 탈출의 직접적인 원인입니다. [근거 6]",
+            "seconds": 5.598940372467041,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "소설에서는 처음부터 공룡들이 탈출에 성공했고 네드리의 행동은 일련의 착오였던 반면, 영화에서는 네드리가 안전통제장치를 꺼 공룡들이 탈출했다. [근거 6]",
+            "seconds": 1.6388916969299316,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서는 이야기 시작부터 공룡들이 탈출에 성공하며 네드리의 행동은 일련의 착오였지만, 영화에서는 네드리가 안전통제장치를 꺼 공룡들이 탈출했다. [근거 6]",
+            "seconds": 1.7242484092712402,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서는 시작부터 공룡들이 탈출에 성공했으며, 네드리의 행동은 일련의 착오였다고 서술된다. 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 공룡 탈출의 원인이다. [근거 6]",
+            "seconds": 5.457411766052246,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "소설에서는 공룡들이 이야기 시작부터 탈출에 성공하며, 네드리의 행동은 일련의 착오로 설명됩니다. 영화에서는 네드리가 안전통제장치를 꺼 버린 것이 탈출의 원인입니다. [근거 6]",
+            "seconds": 7.113337516784668,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              6
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "일본 침몰",
+      "question": "주인공 오노데라의 출신지는 원작과 2006년 영화에서 어떻게 다른가?",
+      "keywords": [
+        "고베",
+        "아이즈"
+      ],
+      "truth": "원작: 고베시. 2006년 영화: 아이즈 지방 양조장의 아들.",
+      "sources": [
+        {
+          "n": 1,
+          "title": "일본 침몰 (1973)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "일본 침몰 (2006년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 3,
+          "title": "일본 침몰 (2006년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 4,
+          "title": "일본 침몰",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 5,
+          "title": "일본 침몰 (2006년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 6,
+          "title": "일본 침몰 (1973년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 7,
+          "title": "일본 침몰 (2006년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 8,
+          "title": "일본 침몰 (2006년 영화)",
+          "label": "위키백과 · 영화"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "오노데라는 원작에서는 고베시 출신이지만, 2006년 영화에서는 아이즈 지방의 양조장의 아들로 바뀌었습니다 [근거 7].",
+            "seconds": 4.003656625747681,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "원작에서 오노데라는 고베시 출신이고, 2006년 영화에서는 아이즈 지방 양조장의 아들로 설정되었습니다. [근거 7]",
+            "seconds": 2.308500289916992,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작에서 오노데라는 고베시 출신이고, 2006년 영화에서는 아이즈 지방 양조장의 아들로 설정됩니다. [근거 7]",
+            "seconds": 3.2764675617218018,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작에서 오노데라는 고베시 출신이고, 2006년 영화에서는 아이즈 지방 양조장의 아들로 설정되었습니다. [근거 7]",
+            "seconds": 2.2660934925079346,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "원작에서 오노데라는 **고베시 출신**이지만, 2006년 영화에서는 **아이즈 지방 양조장의 아들**로 설정이 바뀌었다. [근거 7]",
+            "seconds": 2.8746020793914795,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "오노데라는 원작에서 **고베시 출신**이지만, 2006년 영화에서는 **아이즈 지방 양조장의 아들**로 설정이 바뀌었습니다. [근거 7]",
+            "seconds": 4.5472753047943115,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작에서 오노데라는 **고베시 출신**이지만, 2006년 영화에서는 **아이즈 지방 양조장의 아들**로 설정이 바뀌었다. [근거 7]",
+            "seconds": 2.711291790008545,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "오노데라는 **원작에서는 고베시 출신**이지만, **2006년 영화에서는 아이즈 지방 양조장의 아들**로 설정이 바뀌었습니다. [근거 7]",
+            "seconds": 2.693885564804077,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "오노데라는 **원작에서는 고베시 출신**이지만, **2006년 영화에서는 아이즈 지방 양조장의 아들**로 설정이 바뀌었습니다. [근거 7]",
+            "seconds": 7.496129751205444,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "오노데라는 **원작에서는 고베시 출신**이지만, **2006년 영화에서는 아이즈 지방의 양조장 아들**로 설정이 바뀌었습니다. [근거 7]",
+            "seconds": 3.661271810531616,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "원작에서 오노데라는 고베시 출신이지만, 2006년 영화에서는 아이즈 지방 양조장의 아들로 바뀌었다. [근거 7]",
+            "seconds": 1.4187192916870117,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작의 오노데라는 고베시 출신이며, 2006년 영화에서는 아이즈 지방 양조장의 아들로 바뀌었다. [근거 7]",
+            "seconds": 1.2971234321594238,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작의 오노데라는 고베시 출신이지만, 2006년 영화에서는 아이즈 지방 양조장의 아들로 바뀌었다. [근거 7]",
+            "seconds": 1.7068514823913574,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "오노데라는 원작에서는 **고베시 출신**이지만, 2006년 영화에서는 **아이즈 지방 양조장의 아들**로 설정이 바뀌었습니다. [근거 7]",
+            "seconds": 1.386878252029419,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              7
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "위대한 유산 (소설)",
+      "question": "1998년 영화판은 원작과 시대·공간 배경이 어떻게 다른가?",
+      "keywords": [
+        "런던",
+        "뉴욕"
+      ],
+      "truth": "원작: 1812~1827년 런던. 1998년 영화: 1990년대 뉴욕.",
+      "sources": [
+        {
+          "n": 1,
+          "title": "위대한 유산 (소설) (1861)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "위대한 유산 (1998년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 3,
+          "title": "Miss Havisham’s dress: Materialising Dickens in film adaptations of Great Expectations 14쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 4,
+          "title": "위대한 유산 (1998년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 5,
+          "title": "위대한 유산 (1998년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 6,
+          "title": "Miss Havisham’s dress: Materialising Dickens in film adaptations of Great Expectations 16쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 7,
+          "title": "위대한 유산 (1998년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 8,
+          "title": "위대한 유산 (1998년 영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 9,
+          "title": "Miss Havisham’s dress: Materialising Dickens in film adaptations of Great Expectations 17쪽",
+          "label": "PDF · 논문"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "1998년 영화판은 원작의 1812년부터 1827년 사이 런던 배경과 달리, 주무대를 현대 1990년대 뉴욕으로 옮겼습니다. [근거 2]",
+            "seconds": 1.2848453521728516,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "원작은 1812~1827년 런던을 배경으로 하지만, 1998년 영화판은 주무대를 1990년대 뉴욕으로 옮겼습니다. [근거 2]",
+            "seconds": 1.9864146709442139,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 1812~1827년 사이 런던을 배경으로 하지만, 1998년 영화판은 주무대를 1990년대 뉴욕으로 옮겼습니다. [근거 2]",
+            "seconds": 4.116766691207886,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 1812~1827년 런던을 배경으로 하지만, 1998년 영화판은 시대와 주무대를 바꿔 1990년대 뉴욕을 배경으로 합니다. [근거 2]",
+            "seconds": 4.384627342224121,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "원작은 **1812년부터 1827년 사이의 런던**을 주무대로 하지만, 1998년 영화판은 시대를 **현대의 1990년대**로 옮기고 주무대를 **뉴욕**으로 변경했다. [근거 2]",
+            "seconds": 5.476212978363037,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 **1812~1827년 사이의 런던**을 배경으로 하지만, 1998년 영화판은 시대를 **현대의 1990년대**로 옮기고 주무대를 **뉴욕**으로 변경했다. [근거 2] 원작은 1810년대를 배경으로 하며 런던을 주요 공간으로 삼는다. [근거 1]",
+            "seconds": 2.84214186668396,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              1,
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "1998년 영화판은 원작의 **1812~1827년 런던** 배경을 **현대의 1990년대 뉴욕**으로 옮겼다. [근거 2]",
+            "seconds": 4.232017755508423,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "원작은 **1812~1827년 런던**을 배경으로 하지만, 1998년 영화판은 주무대를 **현대인 1990년대 뉴욕**으로 옮겼습니다. [근거 2]",
+            "seconds": 5.272134065628052,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 **1812~1827년의 런던**을 배경으로 하지만, 1998년 영화판은 주무대를 **현대인 1990년대 뉴욕**으로 옮겼습니다. [근거 2]",
+            "seconds": 3.1514828205108643,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 **1812~1827년의 런던**을 배경으로 하지만, 1998년 영화판은 주무대를 **현대인 1990년대의 뉴욕**으로 옮겼습니다. [근거 2]",
+            "seconds": 7.287734508514404,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "원작은 1812년부터 1827년 사이의 런던을 배경으로 하지만, 1998년 영화판은 주무대를 현대 1990년대 뉴욕으로 바꾸었다. [근거 2]",
+            "seconds": 1.5964088439941406,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 1812년부터 1827년 사이의 런던을 배경으로 하지만, 1998년 영화판은 주무대를 현대 1990년대 뉴욕으로 변경했다. [근거 2]",
+            "seconds": 1.4690709114074707,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작은 1812년부터 1827년 사이의 런던을 배경으로 하지만, 1998년 영화판은 주무대를 현대 1990년대 뉴욕으로 변경했다. [근거 2]",
+            "seconds": 1.5489776134490967,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "원작은 1812~1827년의 런던을 배경으로 하지만, 1998년 영화판은 주무대를 현대인 1990년대 뉴욕으로 옮겼습니다. [근거 2]",
+            "seconds": 5.545371055603027,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 2,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "question": "작가 마이클 크라이튼의 다른 대표작은?",
+      "keywords": [
+        "안드로메다"
+      ],
+      "truth": "《안드로메다 스트레인》, 《스피어》, 《콩고》, 《타임라인》 등 (작가 문서).",
+      "sources": [
+        {
+          "n": 1,
+          "title": "쥬라기 공원 (소설) (1990)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "마이클 크라이튼",
+          "label": "위키백과 · 관련 문서"
+        },
+        {
+          "n": 3,
+          "title": "마이클 크라이튼",
+          "label": "위키백과 · 관련 문서"
+        },
+        {
+          "n": 4,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 5,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 6,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 7,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 8,
+          "title": "쥬라기 공원 한국어 출간 정보",
+          "label": "국립중앙도서관 · 한국어 출간 정보"
+        },
+        {
+          "n": 9,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 13쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 10,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 1쪽",
+          "label": "PDF · 논문"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》이 있습니다[근거 3].",
+            "seconds": 3.985889196395874,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "마이클 크라이튼의 다른 유명한 작품으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 2.8647007942199707,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 4.0692362785339355,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 유명한 작품으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 2.420480728149414,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 5.584304094314575,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 3.5308279991149902,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 3.977736711502075,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》(1969), 《콩고》(1980), 《스피어》(1987), 《타임라인》(1999), 《프레이》(2002), 《떠오르는 태양》 등이 있습니다. [근거 3]",
+            "seconds": 2.993624687194824,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》(1969), 《스피어》(1987), 《프레이》(2002), 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 5.748983383178711,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》(1969), 《스피어》(1987), 《프레이》(2002), 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 있습니다. [근거 3]",
+            "seconds": 3.3709075450897217,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 마이클 크라이튼의 다른 유명한 작품으로 언급됩니다. [근거 3]",
+            "seconds": 4.236079216003418,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 마이클 크라이튼의 다른 유명한 작품으로 언급된다. [근거 3]",
+            "seconds": 1.9486498832702637,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》 등이 마이클 크라이튼의 다른 유명한 작품이다. [근거 3]",
+            "seconds": 5.4014294147491455,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "마이클 크라이튼의 다른 대표작으로는 《안드로메다 스트레인》, 《스피어》, 《프레이》, 《콩고》, 《떠오르는 태양》, 《타임라인》이 있습니다. [근거 3]",
+            "seconds": 2.490908145904541,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "question": "이 소설 원서 초판의 첫 인쇄 부수는 몇 부였나?",
+      "keywords": [],
+      "truth": "어느 문서에도 없음 → '확인되지 않음'이 정답.",
+      "sources": [
+        {
+          "n": 1,
+          "title": "쥬라기 공원 (소설) (1990)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 3,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 4,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 5,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 6,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 7,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 8,
+          "title": "마이클 크라이튼",
+          "label": "위키백과 · 관련 문서"
+        },
+        {
+          "n": 9,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 11쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 10,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 1쪽",
+          "label": "PDF · 논문"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다",
+            "seconds": 1.0899512767791748,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 4.410672664642334,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 1.4394896030426025,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 1.8213582038879395,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 1.411076545715332,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 1.6891052722930908,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 4.7336108684539795,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다",
+            "seconds": 1.5002543926239014,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 2.00498366355896,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 5.58855676651001,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다",
+            "seconds": 1.8436334133148193,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다",
+            "seconds": 3.4003992080688477,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          },
+          {
+            "text": "제공된 문서에서 확인되지 않습니다",
+            "seconds": 1.286693811416626,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "제공된 문서에서 확인되지 않습니다.",
+            "seconds": 1.8624327182769775,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": null,
+            "unknown": true,
+            "cited": [],
+            "has_cite": false
+          }
+        ]
+      }
+    },
+    {
+      "title": "쥬라기 공원 (소설)",
+      "question": "이 소설의 한국어 번역본 출판사는?",
+      "keywords": [
+        "김영사"
+      ],
+      "truth": "김영사 (국립중앙도서관 ISBN 서지정보).",
+      "sources": [
+        {
+          "n": 1,
+          "title": "쥬라기 공원 (소설) (1990)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "쥬라기 공원 한국어 출간 정보",
+          "label": "국립중앙도서관 · 한국어 출간 정보"
+        },
+        {
+          "n": 3,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 4,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 5,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 6,
+          "title": "쥬라기 공원 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 7,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 8,
+          "title": "쥬라기 공원 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 9,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 2쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 10,
+          "title": "Jurassic Park @ 35: Reflections on evolutionary genetics, de-extinction, and the science-society interface 1쪽",
+          "label": "PDF · 논문"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "김영사입니다. [근거 2]",
+            "seconds": 3.324922800064087,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "한국어판 출판사는 김영사입니다. [근거 2]",
+            "seconds": 3.8021345138549805,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본의 출판사는 김영사입니다. [근거 2]",
+            "seconds": 2.0317206382751465,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본의 출판사는 김영사입니다. [근거 2]",
+            "seconds": 2.009944438934326,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "김영사입니다. [근거 2]",
+            "seconds": 1.6973991394042969,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "김영사입니다. [근거 2]",
+            "seconds": 1.414327621459961,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본의 출판사는 김영사입니다. [근거 2]",
+            "seconds": 5.214146375656128,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "한국어 번역본 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 4.918238401412964,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 9.61330771446228,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "『쥬라기 공원』의 한국어 번역본 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 6.911636829376221,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "한국어 번역본 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 1.326483964920044,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본의 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 1.890596866607666,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "한국어 번역본 출판사는 **김영사**입니다. [근거 2]",
+            "seconds": 5.27975606918335,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "한국어 번역본의 출판사는 김영사입니다. [근거 2]",
+            "seconds": 1.4178082942962646,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "채식주의자 (소설)",
+      "question": "주인공 영혜가 고기를 거부하는 것은 연구자들에게 어떤 의미로 해석되나?",
+      "keywords": [
+        "저항"
+      ],
+      "truth": "가부장제·폭력에 대한 저항, 여성 주체성 등 (논문 PDF).",
+      "sources": [
+        {
+          "n": 1,
+          "title": "채식주의자 (소설) (2007)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "Analysing the Spirit of Resistance in The Vegetarian with the Imagery of Meat and Vegetables 4쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 3,
+          "title": "Relational Subjectivities in The Vegetarian: A Postsecular Ecofeminist Reading 5쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 4,
+          "title": "Analysing the Spirit of Resistance in The Vegetarian with the Imagery of Meat and Vegetables 4쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 5,
+          "title": "Relational Subjectivities in The Vegetarian: A Postsecular Ecofeminist Reading 2쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 6,
+          "title": "Relational Subjectivities in The Vegetarian: A Postsecular Ecofeminist Reading 11쪽",
+          "label": "PDF · 논문"
+        },
+        {
+          "n": 7,
+          "title": "채식주의자 (소설)",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 8,
+          "title": "채식주의자 (소설)",
+          "label": "위키백과 · 원작 소설"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "연구자들은 영혜의 고기 거부를 주로 **저항의 한 형태**, **심리적 고통의 증상**, **윤리적 실천**으로 해석하며, 이들 해석이 복합적으로 얽혀 있다고 봅니다. 또한 이는 가족과 사회, 남성 중심 질서와 전통적 성역할에 대한 반발로도 읽힙니다 [근거 3, 4, 6].",
+            "seconds": 1.2703368663787842,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "연구자들은 영혜의 육식 거부를 가족과 사회, 남성 중심 질서 및 전통적 성 역할에 대한 저항으로 해석하기도 합니다. [근거 4] 또 고기 소비에 가려진 동물의 고통과 비인간 생명의 윤리적 의미를 드러내려는 행동으로 보기도 합니다. [근거 6] 다만 이를 저항, 심리적 고통의 증상, 윤리적 실천 가운데 무엇으로 볼지는 연구자들 사이에 의견이 나뉘며, 이 의미들이 복합적으로 나타난다는 해석도 있습니다. [근거 3]",
+            "seconds": 5.468429803848267,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들 사이에서 영혜의 고기 거부는 하나의 의미로 합의되지 않았습니다. 가족과 사회, 가부장적 질서 및 전통적 성 역할에 대한 저항으로 해석되기도 하고, 심리적 고통의 징후나 윤리적 실천으로 읽히기도 합니다. 이 의미들이 복합적으로 얽혀 있다는 해석도 있습니다. [근거 3, 4]\n\n또한 고기 거부를 동물의 고통과 비인간 생명의 윤리적 가치를 외면하는 관습에 참여하지 않으려는 행위로 보는 연구도 있습니다. [근거 6]",
+            "seconds": 3.6130568981170654,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들 사이에 하나로 합의된 해석은 없습니다. 고기 거부는 가족·사회와 가부장적 질서에 대한 저항으로 읽히기도 하고, 동물의 고통을 보이지 않게 만드는 소비 구조에 참여하지 않으려는 윤리적 실천으로 해석되기도 합니다. 한편 심리적 고통의 징후로 보거나, 저항·윤리·고통이 복합적으로 얽힌 행동으로 보는 견해도 있습니다. [근거 3, 4, 5, 6]",
+            "seconds": 3.453488349914551,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "연구자들은 영혜의 고기 거부를 하나의 의미로만 보지 않는다. 주로 다음과 같이 해석한다.\n\n- 가족과 사회에 대한 불만과 저항, 특히 남성 중심 사회와 전통적 성 역할에 대한 반항 [근거 4]\n- 폭력과 트라우마, 심리적 고통의 표현 [근거 3, 5]\n- 동물의 고통을 외면하는 사회적·식문화적 구조를 거부하고, 비인간 생명의 윤리적 가치를 주장하는 행위 [근거 6]\n- 따라서 채식은 저항, 병리적 증상, 윤리적 실천이 복합적으로 얽힌 행위로 해석되기도 한다 [근거 3]",
+            "seconds": 3.957042694091797,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들은 영혜의 고기 거부를 하나의 의미로만 보지 않는다. 기존 연구에서는 이를 **가족과 사회에 대한 저항·반항**, **가부장제와 전통적 성 역할에 대한 도전**으로 해석한다. [근거 4] 또한 고기를 먹지 않음으로써 동물의 고통을 외면하는 사회적·윤리적 구조를 거부하고, **비인간 생명의 윤리적 가치를 드러내는 행위**로도 본다. [근거 6]\n\n다만 연구자들 사이에는 이것이 **저항인지, 심리적 고통의 증상인지, 윤리적 실천인지, 혹은 이들이 결합된 현상인지**에 대해 의견이 나뉜다. [근거 3]",
+            "seconds": 5.7438743114471436,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들은 영혜의 고기 거부를 단순한 식습관이 아니라, **가족과 사회에 대한 불만·저항이자 가부장적 질서와 전통적 성 역할에 대한 도전**으로 해석한다. [근거 4]\n\n또한 고기를 먹지 않음으로써 동물의 고통을 지워 버리는 소비 구조를 거부하고, **비인간 생명의 윤리적 의미를 드러내는 행위**로 보기도 한다. [근거 6] 다만 연구자들 사이에서는 이를 저항, 심리적 고통의 증상, 윤리적 실천 중 무엇으로 볼지, 혹은 이 요소들이 복합적으로 작용한 것으로 볼지 의견이 나뉜다. [근거 3]",
+            "seconds": 3.8548052310943604,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "연구자들은 영혜의 육식 거부를 하나의 의미로 확정하지 않고, **저항, 심리적 고통의 징후, 윤리적 실천 또는 이들이 결합된 행위**로 해석합니다. [근거 3]\n\n- **가족·사회와 가부장제에 대한 저항**: 고기를 적극적으로 거부함으로써 가족과 사회에 대한 불만을 드러내고, 남성 중심 사회와 전통적인 성 역할에 도전하는 행위로 봅니다. [근거 4]\n- **트라우마와 심리적 고통의 표현**: 영혜의 변화를 트라우마, 심리적 고통, 신체적 규범 위반의 틀에서 이해하는 연구들이 있습니다. [근거 5]\n- **비인간 생명에 대한 윤리적 실천**: 육식 관습이 지워 버린 동물의 고통을 드러내고, 동물을 소비 대상으로만 취급하는 구조에 참여하기를 거부하는 몸의 실천으로 읽습니다. [근거 6]",
+            "seconds": 7.543138742446899,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들은 영혜의 육식 거부를 여러 의미로 해석하며, 하나의 해석으로 합의하지는 않습니다. 저항, 심리적 고통의 증상, 윤리적 실천 또는 이들이 불안정하게 결합된 것으로 보는 견해가 있습니다. [근거 3]\n\n- **가족·사회와 가부장제에 대한 저항**: 가족과 사회에 대한 불만과 반항을 표현하며, 남성 중심 사회와 전통적 성 역할에 도전하는 행위로 해석됩니다. [근거 4]\n- **트라우마와 심리적 고통의 표현**: 영혜의 변화를 트라우마, 심리적 고통, 신체적 일탈의 틀에서 이해하는 연구들이 있습니다. [근거 5]\n- **비인간 생명을 향한 윤리적 실천**: 육식 관습 속에서 보이지 않게 된 동물의 고통을 드러내고, 여성과 동물을 소비 대상으로 만드는 구조에 참여하기를 거부하는 행위로도 읽힙니다. [근거 6]",
+            "seconds": 6.594449043273926,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "연구자들은 영혜의 고기 거부를 하나의 의미로 확정하지 않고, **저항·심리적 고통·윤리적 실천이 겹치는 행위**로 해석합니다. [근거 3]\n\n- **가족과 사회에 대한 저항**: 가족과 사회에 대한 불만과 반항을 드러내며, 남성 중심 사회와 전통적인 성 역할에 도전하는 행위로 봅니다. [근거 4]\n- **트라우마와 심리적 고통의 표현**: 영혜의 변화를 트라우마, 심리적 고통, 신체적 규범 위반의 관점에서 읽기도 합니다. [근거 5]\n- **동물과 비인간 생명에 대한 윤리적 실천**: 육식 관습이 가려 온 동물의 고통을 드러내고, 비인간 생명의 윤리적 중요성을 몸으로 주장하는 행위로 해석합니다. [근거 6]\n\n이 해석들은 서로 배타적이라기보다 복합적으로 얽힐 수 있으며, 무엇을 중심 의미로 볼지에 대해서는 연구자들 사이에 견해 차이가 있습니다. [근거 3]",
+            "seconds": 9.760301351547241,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "영혜의 고기 거부는 연구자들에게 트라우마, 심리적 고통, 페미니즘적 저항, 신체적 일탈 등의 틀로 해석되어 왔으며, 저항·윤리적 실천·심리적 증상의 복합일 수 있다는 견해도 있습니다. [근거 3, 5] 또한 가족과 사회에 대한 불만과 반항, 남성 지배 사회 및 전통적 성 역할에 대한 도전으로 해석됩니다. [근거 4]",
+            "seconds": 2.034149169921875,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              5
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "영혜의 고기 거부는 연구자들 사이에서 **저항, 심리적 고통의 증상, 윤리적 실천, 또는 이들이 불안정하게 결합한 현상**으로 해석된다. [근거 3] 또한 가족·사회 및 남성 중심 사회와 전통적 성 역할에 대한 불만과 반항으로 읽히며, 동물의 고통이 지워지는 소비 구조에 참여하지 않으려는 윤리적 거부로도 해석된다. [근거 4, 6]",
+            "seconds": 2.0296003818511963,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "영혜의 육식 거부는 연구자들 사이에서 저항, 심리적 고통의 증상, 윤리적 실천, 또는 이들이 불안정하게 결합한 현상으로 해석된다. [근거 3] 또한 가족·사회와 남성 지배 사회 및 전통적 성 역할에 대한 불만과 반항으로, 동물의 고통을 지워 버리는 소비 구조에 참여하지 않으려는 윤리적 거부로도 읽힌다. [근거 4, 6]",
+            "seconds": 2.225918769836426,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "연구자들은 영혜의 고기 거부를 가족과 사회, 남성 중심 질서에 대한 **저항**으로 해석합니다. [근거 4] 동물의 고통과 비인간 생명의 윤리적 의미를 드러내는 행위로 읽기도 합니다. [근거 6] 다만 저항인지, 심리적 고통의 증상인지, 윤리적 실천인지에 대해서는 연구자들 사이에 견해가 갈립니다. [근거 3]",
+            "seconds": 3.512976884841919,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              3,
+              4,
+              6
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    },
+    {
+      "title": "우리들의 행복한 시간",
+      "question": "원작 소설과 영화에서 주인공 유정의 설정은 어떻게 다른가?",
+      "keywords": [
+        "교수"
+      ],
+      "truth": "원작: 세 번 자살을 시도한 서른 살 대학교수. 영화: 부유한 가정의 대학교수, 사촌에게 당한 상처 (원작·영화 문서).",
+      "sources": [
+        {
+          "n": 1,
+          "title": "우리들의 행복한 시간 (2005)",
+          "label": "소설 메타데이터"
+        },
+        {
+          "n": 2,
+          "title": "우리들의 행복한 시간",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 3,
+          "title": "우리들의 행복한 시간 (영화)",
+          "label": "위키백과 · 영화"
+        },
+        {
+          "n": 4,
+          "title": "무소의 뿔처럼 혼자서 가라 (영화)",
+          "label": "위키백과 · 관련 문서"
+        },
+        {
+          "n": 5,
+          "title": "무소의 뿔처럼 혼자서 가라",
+          "label": "위키백과 · 관련 문서"
+        },
+        {
+          "n": 6,
+          "title": "우리들의 행복한 시간",
+          "label": "위키백과 · 원작 소설"
+        },
+        {
+          "n": 7,
+          "title": "우리들의 행복한 시간 한국어 출간 정보",
+          "label": "국립중앙도서관 · 한국어 출간 정보"
+        }
+      ],
+      "runs": {
+        "gpt-5.4-mini (현재)": [
+          {
+            "text": "원작 소설에서는 유정이 **세 번이나 자살을 시도한 대학 교수이자 전직 대학 가요제 출신 유명가수**로 나옵니다[근거 2].  \n영화에서는 유정이 **자살 시도를 반복하는 부유한 가정의 대학교수**로 설정되어 있습니다[근거 3].",
+            "seconds": 1.1804373264312744,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-luna": [
+          {
+            "text": "소설에서 유정은 대학 교수이자 전직 대학 가요제 출신 유명 가수로 소개됩니다. [근거 2] 영화에서는 부유한 가정의 대학교수로, 어린 시절 사촌에게 성폭행당한 트라우마로 세상과 단절된 인물로 묘사됩니다. [근거 3] 다만 영화에서 유정의 가수 설정이 달라졌거나 빠졌다는 직접적인 설명은 제공된 문서에서 확인되지 않습니다.",
+            "seconds": 5.094700574874878,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서 유정은 대학 교수이자 전직 대학가요제 출신 유명 가수로 묘사됩니다.[근거 2] 영화에서는 부유한 가정의 대학 교수이며, 어린 시절 사촌에게 성폭행당한 트라우마가 있는 인물로 설명됩니다.[근거 3] 영화에서 가수 경력이 유지됐는지는 제공된 문서에서 확인되지 않습니다.",
+            "seconds": 4.988828420639038,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [],
+            "has_cite": true
+          },
+          {
+            "text": "원작 소설에서 유정은 세 차례 자살을 시도한 대학 교수이자 전직 대학 가요제 출신 유명 가수로 설정됩니다. [근거 2] 영화에서는 부유한 가정의 대학교수이며, 어린 시절 사촌에게 성폭행당한 트라우마로 세상과 단절된 인물로 묘사됩니다. [근거 3]\n\n다만 제공된 문서는 이를 원작에서 영화로 바뀐 설정이라고 명시하지 않습니다. 두 문서 모두 유정이 반복적으로 자살을 시도한 대학교수라고 설명합니다. [근거 2, 3]",
+            "seconds": 6.63104510307312,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-luna": [
+          {
+            "text": "원작과 영화 모두 유정은 **자살을 반복적으로 시도한 대학교수**로 설정된다. 다만 세부 설정이 다르다.\n\n- **원작 소설**: 유정은 세 번 자살을 시도한 인물이며, 대학 가요제 출신의 유명 가수이기도 하다. 겉으로는 화려하고 가진 것이 많지만, 어린 시절의 상처와 가족에 대한 배신감 때문에 냉소적인 삶을 살아간다. [근거 2, 6]\n- **영화**: 유정은 부유한 가정 출신의 대학교수로 묘사되며, 어린 시절 사촌에게 성폭행을 당한 트라우마 때문에 세상과 단절된 삶을 살아간다. [근거 3]\n\n즉, 원작은 유정의 **유명 가수 경력과 가족에 대한 배신감**을 강조하고, 영화는 **부유한 가정 배경과 사촌에게 당한 성폭행 트라우마**를 구체적으로 설정했다.",
+            "seconds": 5.900922536849976,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작 소설에서 유정은 **세 번 자살을 시도한 대학 교수이자 전직 대학가요제 출신의 유명 가수**로 설정된다. [근거 2]\n\n영화에서는 유정이 **부유한 가정 출신의 대학 교수**이며, **어린 시절 사촌에게 성폭행을 당한 트라우마** 때문에 세상과 단절된 인물로 묘사된다. [근거 3]\n\n따라서 원작은 유정의 **유명 가수 이력**을 제시하는 반면, 영화는 그녀의 **부유한 가정환경과 성폭행 트라우마**를 구체적으로 부각한다. [근거 2, 3]",
+            "seconds": 10.50275206565857,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "소설에서 유정은 **세 번 자살을 시도한 대학 교수이자, 대학가요제 출신의 유명 가수**로 설정된다. [근거 2]\n\n영화에서는 유정이 **자살을 반복해서 시도하는 부유한 가정의 대학 교수**이며, **어린 시절 사촌에게 성폭행을 당한 트라우마로 세상과 단절된 인물**로 묘사된다. [근거 3]\n\n따라서 소설은 유정의 **가수 경력과 세 번의 자살 시도**를, 영화는 **부유한 가정환경과 성폭행 트라우마**를 구체적으로 강조한다. 영화에서 가수 경력이 어떻게 처리되는지는 제공된 문서에서 확인되지 않습니다.",
+            "seconds": 8.72099757194519,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6.1-sol": [
+          {
+            "text": "- **원작 소설**: 유정은 서른 살의 대학교수이자 대학 가요제 출신의 전직 유명가수로, 세 차례 자살을 시도한 인물입니다. 사형수 윤수를 만나도록 이끄는 모니카 수녀는 유정의 **고모**입니다. [근거 2, 6]\n- **영화**: 유정은 부유한 가정의 대학교수로, 어린 시절 사촌에게 당한 성폭행의 트라우마 때문에 세상과 단절되어 자살 시도를 반복합니다. 모니카 수녀는 **이모**로 설정됩니다. [근거 3]\n\n따라서 문서에서 명확히 확인되는 설정 차이는 **모니카와의 친족 관계가 원작에서는 고모, 영화에서는 이모라는 점**입니다. [근거 2, 3]",
+            "seconds": 8.979549646377563,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "- **원작 소설:** 유정은 서른 살의 대학교수이자 대학 가요제 출신의 전직 유명가수로, 세 차례 자살을 시도한 인물이다. 고모인 모니카 수녀의 부탁으로 사형수 윤수를 만나게 된다. [근거 2, 6]\n- **영화:** 유정은 부유한 가정의 대학교수로, 어린 시절 사촌에게 성폭행당한 트라우마 때문에 세상과 단절된 채 자살 시도를 반복한다. 이모인 모니카 수녀의 권유로 윤수를 만난다. [근거 3]\n\n따라서 명시적으로 확인되는 설정 차이는 **모니카 수녀가 원작에서는 ‘고모’, 영화에서는 ‘이모’라는 점**이다. [근거 2, 3] 영화에서 유정의 전직 가수 설정이 유지되는지는 제공된 문서에서 확인되지 않습니다.",
+            "seconds": 5.996606349945068,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "유정은 **원작과 영화 모두 자살을 시도한 대학교수**지만, 소개되는 이력과 모니카와의 친족 관계에 차이가 있습니다. [근거 2, 3]\n\n- **원작 소설:** 세 차례 자살을 시도한 대학교수이자, 대학 가요제 출신의 유명 가수입니다. 세 번째 시도 후 병원에서 치료받던 중 수녀인 **고모 모니카**의 부탁으로 윤수를 만나러 갑니다. [근거 2]\n- **영화:** 자살 시도를 반복하는 부유한 가정의 대학교수로, 어린 시절 사촌에게 성폭행당한 트라우마 때문에 세상과 단절된 인물로 설명됩니다. 윤수와의 만남을 권하는 모니카는 수녀인 **이모**로 설정되어 있습니다. [근거 3]",
+            "seconds": 54.91308808326721,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-5.6-terra": [
+          {
+            "text": "원작 소설의 유정은 세 차례 자살을 시도한 서른 살의 대학교수이자 전직 대학가요제 출신 유명가수로 소개된다. [근거 2, 6]  \n영화의 유정은 부유한 가정의 대학교수이며, 어린 시절 사촌에게 성폭행당한 트라우마로 세상과 단절해 살아온 인물로 설정된다. [근거 3]",
+            "seconds": 5.8125622272491455,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작 소설의 유정은 어린 시절의 상처와 가족에 대한 배신감으로 냉소적으로 살며 여러 차례 자살을 기도한 서른 살 대학교수이고, 전직 대학가요제 출신 유명 가수로도 소개된다. [근거 2, 6]  \n\n영화의 유정은 부유한 가정의 대학교수로, 어린 시절 사촌에게 성폭행당한 트라우마 때문에 세상과 단절된 채 살아가며 자살 시도를 반복한 인물로 설정된다. [근거 3]  \n\n다만 제공된 문서만으로는 영화가 원작의 설정을 어떤 부분에서 삭제하거나 변경했는지까지는 확인되지 않습니다.",
+            "seconds": 5.376027345657349,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          },
+          {
+            "text": "원작 소설의 유정은 어린 시절의 씻을 수 없는 상처와 가족에 대한 배신감으로 냉소적으로 살며 여러 차례 자살을 기도한 서른 살 대학교수이고, 전직 대학가요제 출신 유명가수로도 소개된다. [근거 2, 6]  \n\n영화의 유정은 부유한 가정의 대학교수로, 어린 시절 사촌에게 성폭행당한 트라우마 때문에 세상과 단절된 불행한 삶을 살아 자살 시도를 반복한 인물로 설정된다. [근거 3]",
+            "seconds": 7.236284971237183,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": false,
+            "cited": [
+              2,
+              3,
+              6
+            ],
+            "has_cite": true
+          }
+        ],
+        "gpt-6-sol": [
+          {
+            "text": "가장 분명한 설정 차이는 모니카와의 관계입니다. 소설에서는 유정을 교도소로 데려가는 모니카가 **고모**이고, 영화에서는 **이모**입니다. [근거 2, 3]\n\n소설은 유정을 대학 교수이자 전직 유명 가수로, 세 차례 자살을 시도한 인물로 소개합니다. 영화는 부유한 가정의 대학 교수이며 어린 시절 성폭행의 상처로 세상과 단절된 인물로 묘사합니다. 다만 이런 설명의 차이가 영화에서 가수 설정이 삭제되었다는 뜻인지는 제공된 문서에서 확인되지 않습니다. [근거 2, 3]",
+            "seconds": 9.416224002838135,
+            "stop": "end_turn",
+            "tokens": null,
+            "error": null,
+            "keywords": 1,
+            "unknown": true,
+            "cited": [
+              2,
+              3
+            ],
+            "has_cite": true
+          }
+        ]
+      }
+    }
+  ]
+}
